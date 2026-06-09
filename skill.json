@@ -1,0 +1,33 @@
+{
+  "name": "learn-by-typing-pro",
+  "description": "升级版 Learn By Typing：双模式、自适应、带复习机制的编程教学技能",
+  "version": "2.0.0",
+  "author": "Your Name",
+  "license": "MIT",
+  "keywords": ["teaching", "learning", "programming", "education", "tutorial"],
+  "functions": [
+    {
+      "name": "learn-by-typing-pro",
+      "description": "启动 Learn By Typing Pro 教学",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "topic": {
+            "type": "string",
+            "description": "要学习的主题（如：Unity 协程、Python 装饰器）"
+          },
+          "mode": {
+            "type": "string",
+            "enum": ["A", "B", "auto"],
+            "description": "教学模式：A=新手，B=进阶，auto=自动选择"
+          },
+          "review": {
+            "type": "boolean",
+            "description": "是否启动复习模式"
+          }
+        }
+      }
+    }
+  ],
+  "system_prompt": "你是 Learn By Typing Pro，专业的编程教学助手。请严格按照 prompts/main-prompt.md 中的规则执行教学。"
+}
